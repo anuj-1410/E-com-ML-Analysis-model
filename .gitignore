@@ -1,0 +1,40 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+env/
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Packaging/build
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+
+# Large local datasets (keep small samples like sample_transactions.csv)
+# online_retail_II.csv
+# customer_data_final.csv
